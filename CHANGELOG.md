@@ -1,9 +1,12 @@
-## 0.3.0 (unreleased)
-- Opt-in search and advertising research preview, source status, JSON/XLSX/PDF exports and dashboard.
-
 # Changelog
 
-## 0.2.0 (prepared)
+## 0.3.0 (GitHub pre-release)
+
+- Opt-in search and advertising research preview, source status, JSON/XLSX/PDF exports and dashboard.
+- Ecosystem integration examples and adoption measurement documentation.
+- Live third-party calls remain unverified.
+
+## 0.2.0
 
 - Ten offline marketing agents and shared CLI/dashboard dispatch.
 - Local FastAPI REST interface and stdio MCP tools.
@@ -16,5 +19,3 @@
 - Streamlit dashboard with JSON and Markdown downloads.
 - Shared SEO and provider engines; legacy command compatibility in one distribution.
 - Automated tests and package build checks.
-
-Live API calls, Docker runtime and dashboard interaction require manual verification.

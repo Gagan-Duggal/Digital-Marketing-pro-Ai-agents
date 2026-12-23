@@ -10,10 +10,22 @@ fetch live websites, measure search traffic, or guarantee SEO rankings. Cloud
 AI calls require the provider's API key, may cost money, and have not been
 live-verified.
 
+## Releases and installation
+
+[v0.3.0 is a GitHub pre-release](https://github.com/Gagan-Duggal/Digital-Marketing-pro-Ai-agents/releases/tag/v0.3.0) with optional live research. The stable installation example below uses v0.2.0. To try the v0.3.0 source:
+
+```sh
+git clone --branch v0.3.0 https://github.com/Gagan-Duggal/Digital-Marketing-pro-Ai-agents.git
+cd Digital-Marketing-pro-Ai-agents
+python -m pip install -e ".[research,dashboard]"
+```
+
+Live provider and marketing API calls require credentials and independent verification.
+
 ## Install from PyPI
 
 [![PyPI](https://img.shields.io/pypi/v/digital-marketing-pro-ai-agents)](https://pypi.org/project/digital-marketing-pro-ai-agents/)
-[![Python CI](https://github.com/gagan5-3/Digital-Marketing-pro-Ai-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/gagan5-3/Digital-Marketing-pro-Ai-agents/actions/workflows/ci.yml)
+[![Python CI](https://github.com/Gagan-Duggal/Digital-Marketing-pro-Ai-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/Gagan-Duggal/Digital-Marketing-pro-Ai-agents/actions/workflows/ci.yml)
 
 ```sh
 python -m pip install digital-marketing-pro-ai-agents==0.2.0
@@ -24,7 +36,7 @@ Python 3.10–3.14 are covered by repository CI. See [public demo deployment](do
 
 ## Help build the toolkit
 
-Browse [open issues](https://github.com/gagan5-3/Digital-Marketing-pro-Ai-agents/issues?q=is%3Aissue+is%3Aopen) and read [contribution guidelines](CONTRIBUTING.md). Documentation, focused regression tests and accessibility improvements are welcome. Discuss a task before starting and check existing coverage.
+Browse [open issues](https://github.com/Gagan-Duggal/Digital-Marketing-pro-Ai-agents/issues?q=is%3Aissue+is%3Aopen) and read [contribution guidelines](CONTRIBUTING.md). Documentation, focused regression tests and accessibility improvements are welcome. Discuss a task before starting and check existing coverage.
 
 ## Quick start: lightweight offline agents
 
@@ -95,13 +107,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [ROADMAP.md](ROADMAP.md),
 The repository includes synthetic examples and GitHub Actions CI. Do not
 interpret template output as real marketing research.
 
-## v0.1.0 release preparation
+## Release validation
 
 The upgraded dashboard supports ten agent modes plus workflow, optional provider selection, and JSON/Markdown downloads. See [release checklist](docs/release-checklist.md). The primary CLI and dashboard share task dispatch; legacy commands are retained as compatibility interfaces.
 
 ## Ten-agent development preview
 
-See [agent input schemas and examples](docs/agents.md). All ten agents are available in the primary CLI and dashboard; the legacy CLI retains its original commands. Paid campaign agents share a metrics engine. No live marketing APIs are used.
+See [agent input schemas and examples](docs/agents.md). All ten agents are available in the primary CLI and dashboard; the legacy CLI retains its original commands. Paid campaign agents share a metrics engine. The ten offline agents do not call live marketing APIs; the separate opt-in research preview can request external evidence.
 
 ## REST API and MCP (v0.2.0)
 
