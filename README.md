@@ -123,3 +123,7 @@ See [local interface setup](docs/interfaces.md). These interfaces run offline an
 Install `.[research]` and see [live research setup](docs/live-research.md).
 
 See [ecosystem integration examples](docs/integrations.md) and [adoption analytics](docs/adoption.md).
+
+## v0.4 development branch
+
+See [all-agent AI interpretation](docs/agent-ai.md) and [read-only Google connector setup](docs/google-connectors.md). These are development features and are not part of the published v0.3.0 tag. Live calls require independent verification.

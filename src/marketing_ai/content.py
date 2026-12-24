@@ -2,7 +2,7 @@
 
 
 def brief(topic: str, audience: str, goal: str = "education") -> dict:
-    if not all(x.strip() for x in (topic, audience, goal)):
+    if not all(isinstance(x, str) and x.strip() and len(x) <= 2000 for x in (topic, audience, goal)):
         raise ValueError("Topic, audience and goal are required")
     return {"topic": topic, "audience": audience, "goal": goal,
             "working_title": f"{topic}: a guide for {audience}",

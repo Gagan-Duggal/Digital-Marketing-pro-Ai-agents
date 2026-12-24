@@ -83,3 +83,5 @@ EXAMPLES = {
         }
     }
 }
+
+EXAMPLES["portfolio"] = {k: v for k, v in EXAMPLES.items() if k != "workflow"}

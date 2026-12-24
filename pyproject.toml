@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "digital-marketing-pro-ai-agents"
-version = "0.3.0"
+version = "0.4.0.dev0"
 description = "Evidence-based marketing automation toolkit"
 readme = "README.md"
 license = {file = "LICENSE"}
@@ -19,6 +19,7 @@ mcp = ["mcp>=1.12,<2"]
 dev = ["pytest>=8,<10", "build>=1,<2"]
 
 [project.scripts]
+marketing-connect = "marketing_ai.connectors_cli:main"
 marketing-research = "marketing_ai.research_cli:main"
 marketing-ai = "marketing_ai.cli:main"
 marketing-api = "marketing_ai.api:main"
