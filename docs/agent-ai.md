@@ -7,3 +7,5 @@ Use marketing-ai TASK INPUT.json --ai for free text or add --structured for vali
 ## Channel-specific diagnostic inputs
 
 Google Ads optionally accepts search_terms rows with term, spend, conversions. Meta Ads optionally accepts reach and creative_rows (name plus standard campaign metrics). Analytics optionally accepts previous with the same four totals. Omitting these fields preserves the original outputs. These are descriptive comparisons, not automatic optimization or causal inference.
+
+Optional SEO technical=true adds static canonical, robots, viewport, link and JSON-LD presence checks. Content accepts keywords and weeks (1–12) for a draft calendar. Email accepts sent and bounced. Social accepts posts with name, reach and engagements. Strategy accepts weights keyed by channels. All are supplied-data analyses, not live measurement or forecasting.

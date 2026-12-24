@@ -4,6 +4,7 @@
 
 - All ten agents support optional AI recommendations, with a validated JSON mode.
 - Portfolio workflow, shared validation, regression tests and offline-mode enforcement.
+- Channel-specific campaign diagnostics, normalized Google data, technical HTML checks, editorial calendars, email delivery metrics, social post comparisons and weighted budget scenarios.
 - Read-only GA4, Search Console and Business Profile connector CLI; live credentials not tested.
 
 ## 0.3.0 (GitHub pre-release)

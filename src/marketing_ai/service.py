@@ -1,16 +1,16 @@
 """Shared task dispatch for CLI and dashboard."""
 from .seo import analyze
-from .content import brief
+from .channel_plans import content_plan, email_analysis, social_analysis, strategy_scenarios
 from .competitor import compare
 from .workflow import run
 from .campaigns import email
 from .diagnostics import paid_search, paid_social, analytics_comparison
 from .expansion import social_media, analytics, local_seo, strategy
 
-HANDLERS = {"seo": analyze, "content": brief, "competitor": compare,
-            "google_ads": paid_search, "meta_ads": paid_social, "email": email,
-            "social_media": social_media, "analytics": analytics_comparison,
-            "local_seo": local_seo, "strategy": strategy}
+HANDLERS = {"seo": analyze, "content": content_plan, "competitor": compare,
+            "google_ads": paid_search, "meta_ads": paid_social, "email": email_analysis,
+            "social_media": social_analysis, "analytics": analytics_comparison,
+            "local_seo": local_seo, "strategy": strategy_scenarios}
 TASKS = (*HANDLERS, "workflow", "portfolio")
 
 def execute(task, data):
