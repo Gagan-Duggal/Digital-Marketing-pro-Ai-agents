@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0.dev0 (unreleased)
+
+- All ten agents support optional AI recommendations, with a validated JSON mode.
+- Portfolio workflow, shared validation, regression tests and offline-mode enforcement.
+- Read-only GA4, Search Console and Business Profile connector CLI; live credentials not tested.
+
 ## 0.3.0 (GitHub pre-release)
 
 - Opt-in search and advertising research preview, source status, JSON/XLSX/PDF exports and dashboard.
