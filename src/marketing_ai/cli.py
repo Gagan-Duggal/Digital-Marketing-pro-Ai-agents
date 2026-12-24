@@ -5,6 +5,7 @@ import logging
 from pathlib import Path
 from .service import execute, TASKS
 from .ai import interpret
+from .structured import recommendations
 from .providers import from_env, ProviderError
 
 
@@ -13,7 +14,10 @@ def main() -> int:
     parser.add_argument("agent", choices=TASKS)
     parser.add_argument("input", type=Path, help="JSON input file")
     parser.add_argument('--ai', action='store_true', help='Send evidence to configured model')
+    parser.add_argument('--structured', action='store_true', help='Validate AI recommendation JSON (requires --ai)')
     args = parser.parse_args()
+    if args.structured and not args.ai:
+        parser.error('--structured requires --ai')
     logging.basicConfig(level=logging.INFO)
     try:
         data = json.loads(args.input.read_text(encoding="utf-8"))
@@ -21,7 +25,7 @@ def main() -> int:
             raise ValueError("Expected a JSON object")
         result = execute(args.agent, data)
         if args.ai:
-            result = {"evidence": result, "ai_recommendations": interpret(args.agent, result, from_env())}
+            result = {"evidence": result, "ai_recommendations": (recommendations if args.structured else interpret)(args.agent, result, from_env())}
         print(json.dumps(result, indent=2, ensure_ascii=False))
         return 0
     except ProviderError as exc:
