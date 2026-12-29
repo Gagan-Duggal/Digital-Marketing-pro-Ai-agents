@@ -10,6 +10,12 @@ Save any example below as a JSON file and run `marketing-ai TASK input.json`. Ra
 }
 ```
 
+Both `marketing_ai.seo` and the compatibility module `marketing_agents.seo` count
+`<img>` and `<img alt>` in `missing_alt`. The first has no attribute and the
+second supplies no value. An explicit empty value (`<img alt="">`) can mark a
+decorative image, so neither analyzer flags it. The check does not judge
+whether the image is decorative or whether a description is useful.
+
 ## content
 
 ```json
